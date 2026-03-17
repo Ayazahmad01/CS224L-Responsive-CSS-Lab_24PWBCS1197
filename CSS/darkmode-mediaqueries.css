@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  color: #222;
+  padding: 20px;
+  transition: background 0.3s, color 0.3s;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+p {
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border: none;
+  background: #2196f3;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: transform 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #121212;
+    color: #f1f1f1;
+  }
+
+  .card {
+    background: #1e1e1e;
+  }
+
+  .btn {
+    background: #0b7dda;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .btn:hover {
+    transform: none;
+  }
+}
+@media (prefers-contrast: more) {
+  body {
+    background: white;
+    color: black;
+  }
+
+  .card {
+    border: 2px solid black;
+  }
+
+  .btn {
+    background: black;
+    color: white;
+  }
+}
+@media print {
+  body {
+    background: white;
+    color: black;
+    padding: 0;
+  }
+
+  .btn {
+    display: none;
+  }
+
+  .card {
+    border: 1px solid black;
+    box-shadow: none;
+  }
+}

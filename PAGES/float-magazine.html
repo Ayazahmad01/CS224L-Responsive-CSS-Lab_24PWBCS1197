@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 2  Float Based Magazine Layout</title>
+  <link rel="stylesheet" href="../css/float-magazine.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Float-Based Magazine Layout</h1>
+    <p>A simple responsive magazine page using only floats</p>
+  </header>
+  <div class="container clearfix">
+    <main class="main-content">
+      <article class="article">
+        <h2>Magazine Article Title</h2>
+        <img src="../images/task2Magzine.jpg" alt="Business Magazine Image" class="float-img">
+        <p>
+          This magazine cover highlights business innovation and entrepreneurship.
+           It features a professional business leader along with headlines about
+           startup growth, innovation, and success strategies.
+        </p>
+        <p>
+          Magazine layouts commonly combine strong visuals with clear typography
+          to attract readers. In this example, the image is floated so the text
+          wraps around it, creating a classic editorial layout similar to real
+          magazines.
+        </p>
+      </article>
+      <section class="multi-column">
+        <h2>Multi-Column Text</h2>
+        <p>
+          This section uses the CSS column property to create a newspaper-style text layout.
+          On larger screens, the content is divided into multiple columns, which improves readability
+          and gives a professional magazine appearance. On smaller screens, the columns are removed
+          so that the content becomes easier to read on mobile devices.
+        </p>
+        <p>
+          Responsive web design ensures that the layout changes according to the screen size.
+          Through media queries, floated layouts can become stacked layouts, allowing better
+          usability and accessibility for tablet and mobile users.
+        </p>
+      </section>
+    </main>
+    <aside class="sidebar">
+      <h2>Sidebar</h2>
+      <p>This is the sidebar section for extra magazine information.</p>
+      <ul>
+        <li>Latest News</li>
+        <li>Featured Stories</li>
+        <li>Popular Posts</li>
+        <li>Contact Info</li>
+      </ul>
+    </aside>
+  </div>
+</body>
+</html>

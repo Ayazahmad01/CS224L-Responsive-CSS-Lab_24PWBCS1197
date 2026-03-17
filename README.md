@@ -7,7 +7,7 @@ Lecturer
 ## Department
 Department of Computer Science  
 University of Engineering & Technology, Peshawar
-۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+---
 ## Project Description
 This lab project demonstrates different CSS layout techniques used in modern responsive web design.
 The project includes implementations of:
@@ -19,7 +19,7 @@ The project includes implementations of:
 - Responsive design using media queries
 - Mobile-first design approach
 - Dark mode and accessibility media queries
-۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+---
 ## Technologies Used
 - HTML5
 - CSS3
@@ -27,7 +27,7 @@ The project includes implementations of:
 - CSS Grid
 - Media Queries
 - Responsive Design Techniques
-۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔۔
+---
 ## Tasks Implemented
 1. Display Property Showcase
 2. Float Based Magazine Layout
@@ -47,3 +47,5 @@ The project includes implementations of:
 16. Breakpoint Implementation
 17. Responsive Utility Classes
 18. Dark Mode Media Queries
+
+---

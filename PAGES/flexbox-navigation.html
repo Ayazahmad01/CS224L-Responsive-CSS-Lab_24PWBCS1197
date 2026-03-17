@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 4 - Flexbox Navigation</title>
+  <link rel="stylesheet" href="../CSS/flexbox-navigation.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">MySite</div>
+
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+
+    <div class="dropdown">
+      <a href="#">Services ▾</a>
+      <div class="dropdown-menu">
+        <a href="#">Web Design</a>
+        <a href="#">SEO</a>
+        <a href="#">Marketing</a>
+      </div>
+    </div>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+<div class="container">
+  <aside class="sidebar">
+    <h3>Sidebar Menu</h3>
+    <a href="#">Dashboard</a>
+    <a href="#">Profile</a>
+    <a href="#">Settings</a>
+  </aside>
+  <main class="content">
+    <h1>Flexbox Navigation System</h1>
+    <p>
+      This page demonstrates a responsive navigation system using Flexbox.
+      The top navigation is horizontal on desktop and becomes a hamburger
+      menu on mobile devices.
+    </p>
+  </main>
+</div>
+<script src="../JS_files/mobile-nav.js"></script>
+</body>
+</html>

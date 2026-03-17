@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  padding: 20px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+section {
+  margin-bottom: 40px;
+}
+h2 {
+  margin-bottom: 15px;
+}
+header, footer, main, aside {
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #ccc;
+}
+header {
+  background: #333;
+  color: white;
+}
+footer {
+  background: #555;
+  color: white;
+}
+main {
+  background: #fff;
+}
+aside {
+  background: #ddd;
+}
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+.float-layout .left {
+  float: left;
+  width: 20%;
+}
+.float-layout main {
+  float: left;
+  width: 60%;
+}
+.float-layout .right {
+  float: left;
+  width: 20%;
+}
+.float-layout footer {
+  clear: both;
+}
+.flex-layout .flex-body {
+  display: flex;
+}
+.flex-layout aside {
+  width: 20%;
+}
+.flex-layout main {
+  flex: 1;
+}
+.grid-layout {
+  display: grid;
+  grid-template-areas:
+    "header header header"
+    "left main right"
+    "footer footer footer";
+  grid-template-columns: 1fr 2fr 1fr;
+}
+.grid-layout header {
+  grid-area: header;
+}
+.grid-layout .left-sidebar {
+  grid-area: left;
+}
+.grid-layout main {
+  grid-area: main;
+}
+.grid-layout .right-sidebar {
+  grid-area: right;
+}
+.grid-layout footer {
+  grid-area: footer;
+}
+@media (max-width: 768px) {
+  .float-layout .left,
+  .float-layout main,
+  .float-layout .right {
+    float: none;
+    width: 100%;
+  }
+  .flex-layout .flex-body {
+    flex-direction: column;
+  }
+  .flex-layout aside,
+  .flex-layout main {
+    width: 100%;
+  }
+  .grid-layout {
+    grid-template-areas:
+      "header"
+      "left"
+      "main"
+      "right"
+      "footer";
+    grid-template-columns: 1fr;
+  }
+}
